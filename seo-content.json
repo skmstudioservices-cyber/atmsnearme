@@ -1,0 +1,74 @@
+{
+  "origin": "https://atmsnearme.pages.dev",
+  "siteName": "ATMs Near Me",
+  "slug": "atm-cash-withdrawal-and-safety-guide",
+  "categoryLabel": "ATM",
+  "kicker": "Cash access and ATM safety",
+  "title": "Finding an ATM Near You: Cash Availability, Fees, Failed Transactions and Safety",
+  "description": "Use a practical ATM checklist for cash availability, bank fees, failed withdrawals, card safety, accessibility and official complaint channels in India.",
+  "intro": "An ATM map pin does not confirm that a machine has cash, is operational or accepts your card. Use your bank's official ATM locator when possible, protect your PIN and keep the transaction reference if a withdrawal fails.",
+  "guideCardTitle": "ATM guide: cash, charges, failed transactions and safety",
+  "guideCardDescription": "Check what to know before withdrawing cash and how to report a failed transaction.",
+  "sections": [
+    {
+      "heading": "Check bank, card and machine details",
+      "body": "An ATM may be owned by your bank or operated by another provider. Check whether the machine accepts your card network and whether your bank imposes fees after free transaction limits. A location listing cannot show cash inventory or machine status unless it has a live, verified feed.",
+      "points": [
+        "Use your bank's official ATM locator where available.",
+        "Check your bank's current fee and free-transaction rules.",
+        "Confirm the machine is in a safe, accessible location.",
+        "Do not rely on an old listing for cash availability."
+      ]
+    },
+    {
+      "heading": "Protect your card and PIN",
+      "body": "Use an ATM in a well-lit public place and inspect the card slot and keypad for anything unusual. Shield the keypad while entering your PIN. Do not accept help from strangers or share OTPs, PINs or card details. If a card is retained or the machine behaves suspiciously, contact your bank through its official number.",
+      "points": [
+        "Shield your PIN and never disclose it to anyone.",
+        "Avoid machines with loose or unusual attachments.",
+        "Use the bank's official contact details for support.",
+        "Block or report a lost card promptly through official channels."
+      ]
+    },
+    {
+      "heading": "Handle a failed or cash-not-dispensed transaction",
+      "body": "If an account is debited but cash is not dispensed, keep the transaction slip or note the date, time, ATM ID, location and transaction reference. Contact the card-issuing bank and lodge a complaint through its official process. If the issue is unresolved, follow the applicable banking ombudsman or RBI complaint route.",
+      "points": [
+        "Record the ATM ID, location, date and transaction reference.",
+        "Contact the issuing bank promptly using official channels.",
+        "Keep SMS alerts and statements as evidence.",
+        "Escalate through the official RBI complaint system if unresolved."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an ATM listing show whether cash is available?",
+      "a": "Usually not. Unless a bank provides a live verified status feed, a location listing cannot confirm cash inventory or machine operation."
+    },
+    {
+      "q": "Why can ATM withdrawals have charges?",
+      "a": "Banks apply fees according to current RBI rules, account terms and transaction limits. Check your own bank's current schedule of charges before relying on a free transaction allowance."
+    },
+    {
+      "q": "What should I do if my account is debited but the ATM gives no cash?",
+      "a": "Keep the transaction reference and ATM details, contact your issuing bank through its official channel and follow its dispute process. Escalate through RBI's official complaint route if needed."
+    },
+    {
+      "q": "Is it safe to accept help from someone at an ATM?",
+      "a": "Do not share your PIN, OTP or card details. Shield the keypad and contact your bank directly if a machine or transaction behaves unexpectedly."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/",
+      "note": "Official banking regulations and consumer information."
+    },
+    {
+      "label": "RBI Complaint Management System",
+      "url": "https://cms.rbi.org.in/",
+      "note": "Official complaint route for eligible unresolved banking grievances."
+    }
+  ]
+}
