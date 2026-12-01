@@ -70,5 +70,66 @@
       "url": "https://cms.rbi.org.in/",
       "note": "Official complaint route for eligible unresolved banking grievances."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "atm-cash-withdrawal-and-card-security-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "ATM",
+      "title": "Using an ATM Safely: Cash, Card Security and What to Check",
+      "description": "A practical ATM checklist covering location verification, cash availability, card safety, transaction records and steps to take if a withdrawal fails.",
+      "intro": "An ATM map listing helps you find a possible cash point, but it does not confirm that the machine is operating, has cash or supports your card. Choose a well-lit, accessible location and use your bank's official app or contact channel for transaction issues.",
+      "sections": [
+        {
+          "heading": "Check the ATM location and access",
+          "body": "Confirm the address and entrance before travelling, especially inside a mall, office complex or transport hub where access hours may differ from the building's directory listing. If a machine is unavailable, use another bank's ATM or an official digital payment option where suitable. Do not follow strangers offering to help at a machine.",
+          "points": [
+            "Check the building entrance and current access arrangements.",
+            "Prefer a well-lit location where you feel safe.",
+            "Do not accept help from strangers or disclose your PIN."
+          ]
+        },
+        {
+          "heading": "Protect your card and PIN",
+          "body": "Inspect the card slot and keypad for anything unusual. Shield the keypad while entering your PIN, keep your card in sight and cancel the transaction if the machine behaves unexpectedly. Never share your PIN, OTP or card credentials. If your card is retained or appears compromised, use the bank's official app or phone number to block it.",
+          "points": [
+            "Cover the keypad while entering your PIN.",
+            "Cancel if the ATM looks tampered with or behaves unexpectedly.",
+            "Use official bank channels to block a lost or retained card."
+          ]
+        },
+        {
+          "heading": "Handle failed withdrawals and disputed transactions",
+          "body": "A failed or incomplete ATM transaction may need investigation by the card-issuing bank. Record the time, location, ATM identifier if shown and transaction reference. Check your account statement and raise a complaint through the bank's official process. Keep the complaint acknowledgement until the matter is resolved.",
+          "points": [
+            "Save the transaction reference and receipt, if available.",
+            "Record the date, time and ATM location accurately.",
+            "Raise a dispute through your bank's official complaint channel."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does an ATM map show whether cash is available?",
+          "a": "Usually not. Cash levels and machine status change; check the bank's official channels and have a backup option."
+        },
+        {
+          "q": "What should I do if an ATM debits my account but gives no cash?",
+          "a": "Record the transaction details and contact your card-issuing bank through its official complaint process. Keep the reference number and monitor the account."
+        },
+        {
+          "q": "Should I let someone help if my ATM card gets stuck?",
+          "a": "Do not share your PIN or credentials. Contact the bank using the official number or app and follow its card-blocking instructions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reserve Bank of India",
+          "url": "https://www.rbi.org.in/",
+          "note": "Official consumer protection and banking complaint information."
+        }
+      ]
+    }
   ]
 }
